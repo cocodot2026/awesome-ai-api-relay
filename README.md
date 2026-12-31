@@ -59,6 +59,18 @@ Services are listed **alphabetically**. Listing does not imply endorsement.
 
 ---
 
+### GetAPI.PRO
+
+| Field | Details |
+|-------|---------|
+| **Website** | [getapi.pro](https://getapi.pro) |
+| **Models** | 106 public models: Claude Opus 5.6 / Sonnet 5.6 / Haiku 5.5, GPT-6.3 Astra / 6.2 Sol, Gemini Helium / 4 Neon, DeepSeek V4 Pro, plus multimodal (Seedance 2.6 / 2.6 Flash / 2.5, Kling 4.5 / 4.0, Wan 3.0, Nano Banana 3, Seedream 5.5) |
+| **Payment** | USD pay-as-you-go (USD 1 = $1, 0% top-up fee, balance never expires; Alipay / WeChat Pay / Stripe) |
+| **API Compatibility** | Native Anthropic (`/v1/messages`, 5m/1h `cache_control`), OpenAI (`/v1/responses` + bridged `/v1/chat/completions`), Gemini REST (`https://api.getapi.pro`) |
+| **Notable Features** | Public unauthenticated pricing (`getapi.pro/pricing`, `pricing.json`), per-request receipts (`X-GetAPI-Generation-Id` / `GET /v1/generation?id=...`), zero prompt retention; operated by Kaelis Technologies, S.L. |
+
+---
+
 ### Ofox.ai
 
 | Field | Details |
@@ -230,6 +242,7 @@ AI API 中转服务作为你的应用与上游 AI 提供商（OpenAI、Anthropic
 |------|------|---------|---------|-----------|------|
 | **API2D** | api2d.com | GPT 系列 | 人民币（支付宝/微信） | OpenAI 兼容 | 老牌中转，稳定可靠 |
 | **CloseAI** | closeai-asia.com | GPT 系列 | 人民币（支付宝/微信） | OpenAI 兼容 | 企业级，GPT 为主 |
+| **GetAPI.PRO** | getapi.pro | Claude / GPT / Gemini / DeepSeek / 多模态（106 款） | 美元按量（支付宝/微信/Stripe，0% 手续费） | Anthropic + OpenAI + Gemini 原生透传及桥接 | 公开免登录实时价目、单笔响应 ID 核验、零提示词留存 |
 | **Ofox.ai** | ofox.ai | 多模型 | 见官网 | OpenAI 兼容 | 新兴平台，持续扩展 |
 | **YAPI** | yapi.uk | Claude + GPT + Gemini + DeepSeek | 人民币（支付宝/微信） | OpenAI + Anthropic 双兼容 | 多模型聚合，支持原生 Claude 格式 |
 
